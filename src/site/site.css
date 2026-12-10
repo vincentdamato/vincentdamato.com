@@ -27,7 +27,7 @@ body,
   margin: 0;
 }
 
-body {
+body.vd-explore {
   background: var(--deep);
   overflow: hidden;
 }
@@ -133,6 +133,14 @@ body {
   border-top: 1px solid var(--rule);
   margin-top: 12px;
   padding-top: 10px;
+}
+
+.vd .intro .home-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--green);
+  font-size: 15px;
+  font-weight: 600;
 }
 
 .vd .intro .hint {

@@ -309,3 +309,55 @@ export const NOTES: Record<"records" | "plane" | "map" | "degree" | "car", { tit
     ],
   },
 };
+
+// ---------- Landing page (vincentdamato.com root) ----------
+
+// Paste a scheduling link here (for example a Calendly page) and every "Book a call"
+// button uses it. Left empty, the buttons open an email instead.
+export const BOOKING_URL = "";
+
+export const HOME = {
+  role: "Investment accountant · Milwaukee",
+  headline: "Finance and accounting work, done faster and checked by an expert.",
+  lede:
+    "I'm an investment accountant who builds automation. I help finance teams take the manual, spreadsheet-heavy work off their plate, and I pair hands-on accounting experience with modern tools, AI included, so the work moves fast and every number is still checked by me.",
+  services: [
+    {
+      name: "Automation sprints",
+      line: "One manual process, rebuilt so it runs itself.",
+      detail:
+        "A short, fixed-scope project on a single process that eats your month: a reconciliation, a recurring report or a data pull. You get a tool that runs it with checks built in, and documentation your team can follow.",
+    },
+    {
+      name: "Hedge and swap accounting desk",
+      line: "Derivatives accounting without a derivatives hire.",
+      detail:
+        "Hedge documentation, effectiveness testing and journal entries for interest rate and FX swaps under ASC 815, for companies that hedge but don't have a derivatives accountant on staff.",
+    },
+    {
+      name: "Variance and KPI pack",
+      line: "What moved, why, and what it means.",
+      detail:
+        "A monthly pack with budget against actual, the KPIs that matter to your business and plain-language commentary, ready to hand to your owners, board or lender.",
+    },
+  ],
+  proof: [
+    {
+      label: "Day job",
+      text: "OTC derivatives accounting at a large U.S. life insurer: swaps, hedge effectiveness testing, and GAAP and statutory reporting.",
+    },
+    {
+      label: "Builder",
+      text: "I write the tools I use, from process automation to the options projects on my GitHub and the 3D office on this site.",
+    },
+    {
+      label: "Training",
+      text: "BBA in Finance from the University of Iowa, where I covered equity research as an analyst for the Krause Fund.",
+    },
+  ],
+  steps: [
+    ["Intro call", "We talk through the process or report you want fixed."],
+    ["Written scope", "You get a short plan with what I'll deliver and when."],
+    ["Build and hand off", "I build it, test it against your numbers and walk your team through it."],
+  ],
+};

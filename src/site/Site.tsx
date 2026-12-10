@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import {
   ABOUT, BOOK_SHELF, CHESS_ELO, MUSIC, DEGREE, EMAIL, GITHUB, ITEMS, LINKEDIN, MAIN_MENU, NOTES, PLACE_GROUPS, PROJECTS, RATINGS, SOCIALS, type ItemId } from "./content";
 import { isMuted, ringPhone, setMuted, unlockSound } from "./ring";
@@ -855,6 +856,7 @@ export default function Site() {
             <p className="hint hint-touch">Tap around to explore</p>
           </>
         )}
+        <Link className="home-link" to="/">Back to the main page</Link>
       </header>
 
       <div className="topbar" hidden={!!open}>
